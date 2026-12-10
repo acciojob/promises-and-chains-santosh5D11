@@ -6,7 +6,7 @@ form.addEventListener("submit",function(e){
 	let name = document.getElementById("name").value;
 
 	// Validate inputs
-	if(age === ""  || name.trin() === ""){
+	if(age === ""  || name.trim() === ""){
 		alert("Please enter valid details");
 		return;
 	}
